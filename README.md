@@ -6,7 +6,7 @@
 
 ## 下载
 
-完整程序（约 200 MB，含 exe 及运行库）请从本仓库的 [Releases 页面](releases/latest) 下载 `历史事件时间线3.0-windows.zip`，解压后双击 `历史事件时间线.exe` 即可运行。
+完整程序（约 200 MB，含 exe 及运行库）请从本仓库的 [Releases 页面](releases/latest) 下载附件 `3.0-windows.zip`，解压后双击 `历史事件时间线.exe` 即可运行。
 
 > 由于 GitHub 对单个 Git 文件有 100 MB 的限制，程序本体以 Release 附件形式提供，仓库中只保留使用说明与示例文件。
 
